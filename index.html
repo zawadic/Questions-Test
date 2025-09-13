@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exam</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Study with Zawad</h1>
+
+  <div class="form-row">
+    <label for="name">Name:</label>
+    <input type="text" id="name">
+
+    <label for="roll">Roll:</label>
+    <input type="text" id="roll">
+
+    <label for="date">Date:</label>
+    <input type="date" id="date">
+  </div>
+
+  <hr />
+
+  <div class="questions">
+    
+    <!-- Question 1 -->
+    <div class="question">
+      <h3>1. What does HTML stand for?</h3>
+      <ul>
+        <li><input type="radio" name="q1"> a) Hyper Tool Markup Language</li>
+        <li><input type="radio" name="q1"> b) Hyper Text Markup Language</li>
+        <li><input type="radio" name="q1"> c) Home Text Machine Language</li>
+        <li><input type="radio" name="q1"> d) None of the above</li>
+      </ul>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="question">
+      <h3>2. CSS is used for?</h3>
+      <ul>
+        <li><input type="radio" name="q2"> a) Structuring content</li>
+        <li><input type="radio" name="q2"> b) Styling web pages</li>
+        <li><input type="radio" name="q2"> c) Connecting to server</li>
+        <li><input type="radio" name="q2"> d) Creating databases</li>
+      </ul>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="question">
+      <h3>3. Write the full form of CSS:</h3>
+      <input type="text" class="short-answer" placeholder="Your answer here...">
+    </div>
+
+    <!-- Question 4 -->
+    <div class="question">
+      <h3>4. What tag is used to make text bold in HTML?</h3>
+      <input type="text" class="short-answer" placeholder="Your answer here...">
+    </div>
+
+    <!-- Question 5 -->
+    <div class="question">
+      <h3>5. Choose the correct HTML element for inserting a line break:</h3>
+      <ul>
+        <li><input type="radio" name="q5"> a) &lt;break&gt;</li>
+        <li><input type="radio" name="q5"> b) &lt;br&gt;</li>
+        <li><input type="radio" name="q5"> c) &lt;lb&gt;</li>
+        <li><input type="radio" name="q5"> d) &lt;line&gt;</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Buttons -->
+  <!-- Buttons -->
+<div class="buttons">
+  <button onclick="window.print()">🖨️ Print Exam</button>
+  <button onclick="submitExam()">✅ Submit</button>
+</div>
+
+<!-- Timer Display -->
+<div class="timer" id="timer">Time Left: 05:00</div>
+
+<!-- Result Display -->
+<div class="result" id="result"></div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
